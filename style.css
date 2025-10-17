@@ -1,0 +1,141 @@
+/* ======= GENERAL ======= */
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #312886, #7c1313);
+  color: #f5cf7c;
+  line-height: 1.6;
+}
+
+/* ======= HEADER ======= */
+header {
+  background: linear-gradient(to right, #81baff, #e85c6c); /* Blue to red gradient */
+  color: #ffe6ac;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 8px solid #edad6c; /* orange */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+header p {
+  font-style: "Georgia", serif;
+  color: #eccd66;
+}
+
+/* ======= NAVIGATION BAR ======= */
+nav {
+  background: linear-gradient(to right, #ff8181, #e8b75c);
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: #7c5d4d;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #81baff; /* sky blue hover */
+  text-decoration: underline;
+}
+
+/* ======= MAIN CONTENT ======= */
+main {
+  padding: 30px;
+  text-align: center;
+}
+
+main h2 {
+  color: #ffe6ac; /* brown headings */
+}
+
+main p {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* ======= VIDEO CONTAINER ======= */
+.video-container {
+  display: flex;
+  justify-content: center;   /* centers horizontally */
+  align-items: center;       /* centers vertically if given height */
+  margin: 20px auto;
+  max-width: 600px;
+  text-align: center;
+}
+
+.video-container video {
+  width: 170%;              /* fills container properly */
+  height: auto;             /* keeps proportions */
+  border-radius: 15px;
+  display: block;
+}
+/* ======= FOOTER ======= */
+footer {
+  background:linear-gradient(to right, #ff8181, #e8b75c);
+  color: #6cb0e8;
+  text-align: center; 
+  padding: 15px;
+  font-weight: bold;
+  margin-top: 30px;
+  border-top: 5px solid #fcd116;
+}
+
+/* ======= OPTIONAL: ADD BOXES FOR GAMABA PROFILES ======= */
+.awardee-card {
+  background: #8eb8e3;
+  border: 2px solid #ce1126;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 20px auto;
+  width: 80%;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+
+.awardee-card h3 {
+  color: linear-gradient(to right, #00468c, #c83e34); /* Blue to red gradient */
+}
+
+.content-section {
+  display: flex;             /* puts image and text side by side */
+  align-items: center;       /* aligns them vertically in the middle */
+  justify-content: center;   /* centers the whole pair on the page */
+  gap: 20px;                 /* space between the image and text */
+  margin-top: 20px;
+}
+
+.content-section img {
+  width: 250px;              /* adjust image size */
+  height: auto;
+  border-radius: 15px;       /* soft rounded corners */
+  border: 3px solid #ffdd81; /* optional: blue border */
+}
+
+.content-section p {
+  width: 45%;                /* makes text narrower for side-by-side */
+  text-align: justify;       /* makes text edges neat */
+  font-size: 16px;
+  line-height: 1.6;
+}
+a img {
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: End; 
+}
+
+a img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(173, 36, 36, 0.3);
+}
+video {
+  width: 300px;
+  height: auto;
+  border-radius: 10px; /* optional: rounded corners */
+}

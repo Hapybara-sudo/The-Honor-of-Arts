@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="style.css"> <head>
+  <meta charset="UTF-8">
+  <title>Contact</title>
+  <style>.info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  margin: 40px auto;
+  max-width: 1000px;
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: #f1cd7e;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: all 0.8s ease;
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+/* Alternate layout: image on the right, text on the left */
+.info-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.info-row img {
+  width: 40%;
+  border-radius: 15px;
+  border: 3px solid #c0a262;
+  object-fit: cover;
+}
+
+.info-text {
+  width: 60%;
+  text-align: left;
+  font-family: "Georgia", serif;
+}
+
+.info-text h3 {
+  color: #a65332;
+  margin-bottom: 10px;
+}
+
+.info-text p {
+  color: #503b20;
+  line-height: 1.6;
+}
+
+/* Fade in animation */
+.info-row.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive design for phones */
+@media (max-width: 768px) {
+  .info-row, .info-row.reverse {
+    flex-direction: column;
+  }
+  .info-row img, .info-text {
+    width: 100%;
+  }
+  .info-text {
+    text-align: center;
+  }
+}</style>
+</head>
+<body>
+  <header>
+    <h1>.𖦹🍰꒷.˙About Us˙.꒷🍰.𖦹˙—</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">Analysis</a>
+    <a href="videos.html">Webinar</a>
+    <a href="contact.html">Reflections</a>
+    <a href="More.html"><img src="ca515a435af408a5bb4a433f8b47a3c2-removebg-preview.png" alt="More Page" width="100" height="100" style="border-radius: 10px;"></a>
+  </nav>
+
+  <main>
+    <audio id="bg-music" autoplay loop>
+  <source src="Little Things.mp3" type="audio/mpeg">
+</audio>
+    <h2>Get in Touch˚.🎀༘⋆</h2>
+ <div class="info-section">
+
+  <div class="info-row hidden">
+    <img src="424f0081bc01e1fc79e47fd0c14fcf53.jpg" alt="Tradition 1" style="width:250px; height:auto;">
+    <div class="info-text">
+      <h3>Introduction .¸✯₊˚ʚ ᗢ₊˚✧ ﾟ.</h3>
+      <p>Having realised the importance of GAMABA Awardees, it is such an interesting creations that truly forms their own culture, traditions, beliefs and people. What a wonderful world we live in! Our project explored one of the 3 GAMABA Awardees that of course is in the list of the GAMABA Award as they deserve it. To this, we studied their background and learn how they approached their art, how it was formed, and preserved throughout the years. It wasn't such a simple task for the awardees and they shared it to the whole country. They truly are legends of arts.</p>
+    </div>
+  </div>
+
+  <div class="info-row reverse hidden">
+    <img src="85ee714b8e92552a7f98bff80461a173.jpg" alt="Tradition 2" style="width:250px; height:auto;">
+    <div class="info-text">
+      <h3>Teamwork .¸✯₊˚ʚ ᗢ₊˚✧ ﾟ.</h3>
+      <p>We never had proper Communication. Our Leader Gambet, handled the webinar, checked our activities, and Managed the group. Silvestre had handle the digital e brochure, and I, Apal, had volunteered to do the web programming and designing, as well as creating the literary analysis and this group reflection through interviews. It was tough really but at the very last moment, all members specifically those who are offline have joined together to create the webinar. We had fun and it was such a joyful group intreview.</p>
+    </div>
+  </div>
+
+  <div class="info-row hidden">
+    <img src="361c0c6cd67104b8eb1f0cdc72b34962.jpg" alt="Tradition 3" style="width:250px; height:auto;">
+    <div class="info-text">
+      <h3>Insights and Learnings .¸✯₊˚ʚ ᗢ₊˚✧ ﾟ.</h3>
+      <p>We learned in the GAMABA Awardees their determination of their crafts and being passed down to generations to preserve Filipino culture, traditions, and heritage that define the cultural identity of their indigenous communities. Lang Dulay encouraged the youth to value their roots and continue the sacred art of the dream-inspired weaving. Alonzo Saclag, inspired the Kalinga people through his tireless efforts to revive traditional music, dances, and rituals. lastly, Salinta Monon motivated local women to take pride in their craftsmanship and preserve their cultural stories through each handmade fabric. Such wonderful stories, truly meant to be honored and seen.</p>
+    </div>
+  </div>
+
+  <div class="info-row reverse hidden">
+    <img src="658aaacef27e350fcb06a81a6305c734.jpg" alt="Tradition 4" style="width:250px; height:auto;">
+    <div class="info-text">
+      <h3>Conclusions .¸✯₊˚ʚ ᗢ₊˚✧ ﾟ.</h3>
+      <p>We study, we fought, and we came together. It truly is a mystery how people can be on their own and suddenly teamwork can happen with everyone together. Just like how the GAMABA Awardees came to their people and brought them together through the voices of their art, souls of the past, and eyes of were it speaks louder than words. The GAMABA Award has teaches us a lot of their national living treasures and the Filipino individuals whose traditioinal folk art skills are the highest technical and artistic excellence and are actively practiced in their communities. They are not just called for their art form created but because it is a art that is threatend with extinction that has been brought back to life to be remembered and told. </p>
+    </div>
+  </div>
+</div>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  const hiddenElements = document.querySelectorAll('.hidden');
+  hiddenElements.forEach(el => observer.observe(el));
+</script>
+ <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+  <script>
+    tsParticles.load("tsparticles", {
+      background: { color: "transparent" },
+      fullScreen: { enable: true, zIndex: -1 },
+      particles: {
+        number: { value: 60 },
+        color: { value: ["#ffffff", "#ffd6f9", "#dbeaff"] },
+        shape: { type: "circle" },
+        opacity: {
+          value: 0.9,
+          animation: { enable: true, speed: 1, minimumValue: 0.3, sync: false }
+        },
+        size: {
+          value: { min: 1, max: 3 },
+          animation: { enable: true, speed: 2, minimumValue: 0.5, sync: false }
+        },
+        move: {
+          enable: true,
+          speed: 0.3,
+          direction: "none",
+          random: true,
+          straight: false,
+          outModes: "out"
+        },
+        twinkle: {
+          particles: {
+            enable: true,
+            frequency: 0.25,
+            opacity: 1
+          }
+        }
+      },
+      detectRetina: true
+    });
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      background: radial-gradient(circle at center, #0f0f81 0%, #8a0b0b 100%);
+      color: rgb(255, 210, 87);
+      text-align: center;
+      font-family: sans-serif;
+    }
+    .content {
+      position: relative;
+      z-index: 1;
+      margin-top: 150px;
+    }
+  </style>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Combo PT <3  | ⋆. 𐙚˚࿔ GROUP 2 𝜗𝜚˚⋆</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="more.css"><head>
+  <meta charset="UTF-8">
+  <title>Group Members</title>
+  <style>
+     body { font-family: "Georgia", serif; margin: 0; background: linear-gradient(to bottom, #7697f1, #d66d6d); }
+    header { background:linear-gradient(to right, #81baff, #e85c5c); padding: 15px; text-align: center; }
+    nav { background: #8bb7db; padding: 10px; text-align: center; }
+    nav a { color: rgb(43, 57, 94); margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { padding: 20px; text-align: center; }
+    footer { background: #6ce8e8; color: rgb(165, 46, 42); text-align: center; padding: 10px; margin-top: 20px; }
+    /* ✨ New header text colors ✨ */
+  h1 {
+    color:#ffd4a2;
+  }
+  h2 {
+    color: #e2cf78;
+    text-align: center; /* centers it horizontally */
+  }
+  .card {
+    background: rgb(212, 183, 151);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    padding: 20px;
+    margin: 30px auto;
+    width: 40%;
+    max-width: 200px;
+    text-align: center;
+  }
+
+  .hidden {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+  }
+
+  .show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>꘎♡━━━━━♡꘎GROUP 2 MEMBERS꘎♡━━━━━♡꘎</h1>
+  </header>
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">Analysis</a>
+    <a href="videos.html">Webinar</a>
+    <a href="contact.html">Reflections</a>
+    <a href="More.html"><img src="ca515a435af408a5bb4a433f8b47a3c2-removebg-preview.png" alt="More Page" width="100" height="100" style="border-radius: 10px;"></a>
+  </nav>
+<h2>─┈▨⃟⁕✺⃟ ݆݅༞ ✿°.•ꦿ•.°✿ ݆݅༞✺⃟⁕▨⃟┈─ ABOUT US ─┈▨⃟⁕✺⃟ ݆݅༞ ✿°.•ꦿ•.°✿ ݆݅༞✺⃟⁕▨⃟┈─</h2>
+  <main>
+     <audio id="bg-music" autoplay loop>
+  <source src="Ethereal (Slowed).mp3" type="audio/mpeg">
+</audio>
+ <div class="card-container">
+    <div class="card hidden"><strong>ANGNI, SITTIE</strong><br>Second host for the COR 001 Webinar<img src="download.jpg" alt="Tradition 1" style="width:150px; height:auto;"></div>
+    <div class="card hidden"><strong>APAL, HADIYAH</strong><br>Web programer and designer for APP 001<br>Printer<br>Speaker 1 for COR 001 Webinar<img src="Curly_Hair1.jpg" alt="Tradition 1" style="width:150px; height:auto;"></div>
+    <div class="card hidden"><strong>DELA CRUZ, PHILIP</strong><br>Speaker 2 for COR 001 Webinar<img src="fb2e5f9b-780f-4ff7-9619-a946ff4ad9f8.jpg" alt="Tradition 1" style="width:150px; height:auto;"></div>
+    <div class="card hidden"><strong>GAMBET, KEZIA</strong><br>Leader<br>Manager<br>First host for COR 001 Webinar<br>Planner<img src="c943c575-66da-4d8e-8992-d8716e02c485.jpg" alt="Tradition 1" style="width:150px; height:auto;"></div>
+    <div class="card hidden"><strong>MAGANTOR, AL-HISHAM</strong><br>Participant 2 for COR 001 Webinar<img src="36f8aa46-2735-49d8-8b18-8d062900c69d.jpg" alt="Tradition 1" style="width:150px; height:auto;"></div>
+    <div class="card hidden"><strong>MAGANTOR, SITTIE</strong><br> Paerticipant 3 for COR 001 Webinar<img src="e7b316e9-0f64-4991-9249-4d9db68250ce.jpg" alt="Tradition 1" style="width:150px; height:auto;"></div>
+    <div class="card hidden"><strong>SILVESTRE, KYLE</strong><br>Made the Digital E-Brochure for COR 012<br>Participant 1 for COR 001 Webinar<img src="45a3c640-1e49-41fb-997f-c0dfda791dd5.jpg" alt="Tradition 1" style="width:150px; height:auto;"></div>
+    <div class="card hidden"><strong>WALAG, LOUELA</strong><br> Speaker 3 for COR 001 Webinar<img src="024df6f5-e784-418e-abff-182ee7571a7c.jpg" alt="Tradition 1" style="width:150px; height:auto;"></div>
+    <div class="card hidden">COC<br> A1-G11-GAS-01<br> COMBO PT<br>OCTOBER 18, 2025</div>
+  </div>
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  const hiddenElements = document.querySelectorAll('.hidden');
+  hiddenElements.forEach(el => observer.observe(el));
+</script>
+ <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+  <script>
+    tsParticles.load("tsparticles", {
+      background: { color: "transparent" },
+      fullScreen: { enable: true, zIndex: -1 },
+      particles: {
+        number: { value: 60 },
+        color: { value: ["#ffffff", "#ffd6f9", "#dbeaff"] },
+        shape: { type: "circle" },
+        opacity: {
+          value: 0.9,
+          animation: { enable: true, speed: 1, minimumValue: 0.3, sync: false }
+        },
+        size: {
+          value: { min: 1, max: 3 },
+          animation: { enable: true, speed: 2, minimumValue: 0.5, sync: false }
+        },
+        move: {
+          enable: true,
+          speed: 0.3,
+          direction: "none",
+          random: true,
+          straight: false,
+          outModes: "out"
+        },
+        twinkle: {
+          particles: {
+            enable: true,
+            frequency: 0.25,
+            opacity: 1
+          }
+        }
+      },
+      detectRetina: true
+    });
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      background: radial-gradient(circle at center, #7697f1 0%, #d66d6d 100%);
+      color: rgb(247, 228, 176);
+      text-align: center;
+      font-family: sans-serif;
+    }
+    .content {
+      position: relative;
+      z-index: 1;
+      margin-top: 150px;
+    }
+  </style>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Combo PT <3  | ⋆. 𐙚˚࿔ GROUP 2 𝜗𝜚˚⋆</p>
+  </footer>
+</body>
+</html>
